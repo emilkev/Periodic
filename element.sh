@@ -13,7 +13,7 @@ if [[ $1 ]]
   fi
     if [[ -z $ELEMENT ]]
     then
-      echo "I could not find that element in the database."
+      echo "I could not find that element in the db."
     else
       echo $ELEMENT | while IFS=\| read ATOMIC_NUMBER ATOMIC_MASS MPC BPC SY NAME TYPE
       do
